@@ -14,30 +14,42 @@ Diajukan untuk mengikuti Lomba Esai Psychology competition ( Psycompetition) Bad
   </ol>
 
 # Pendahuluan
-Kesehatan mental merupakan aspek penting bagi individu karena berperan dalam mendukung kesehatan fisik dan kesejahteraan secara menyeluruh (Sari & Susmiatin, 2023). Namun, kesehatan mental telah menjadi masalah global yang signifikan, mempengaruhi individu, keluarga, dan masyarakat di seluruh dunia (Diwyarthi et al., 2023). Data dari World Health Organization (WHO) 2023 mencatat lebih dari 700.000 orang meninggal setiap tahunnya karena bunuh diri akibat tekanan psikologis, depresi, atau gangguan kejiwaan lainnya (Karisma et al., 2023). Di Indonesia, menurut data Riskesdas 2018, prevalensi gangguan mental emosional dengan gejala depresi dan kecemasan pada usia remaja mencapai sekitar 6,1% dari jumlah penduduk, atau setara dengan 11 juta orang (Rachmawati et al., 2022). Gangguan mental emosional jika terus berlanjut, dapat berkembang menjadi masalah psikologis yang lebih serius (Purnamasari et al., 2023).
+
+<div align="justify">
+        Kesehatan mental merupakan aspek penting bagi individu karena berperan dalam mendukung kesehatan fisik dan kesejahteraan secara menyeluruh (Sari & Susmiatin, 2023). Namun, kesehatan mental telah menjadi masalah global yang signifikan, mempengaruhi individu, keluarga, dan masyarakat di seluruh dunia (Diwyarthi et al., 2023). Data dari World Health Organization (WHO) 2023 mencatat lebih dari 700.000 orang meninggal setiap tahunnya karena bunuh diri akibat tekanan psikologis, depresi, atau gangguan kejiwaan lainnya (Karisma et al., 2023). Di Indonesia, menurut data Riskesdas 2018, prevalensi gangguan mental emosional dengan gejala depresi dan kecemasan pada usia remaja mencapai sekitar 6,1% dari jumlah penduduk, atau setara dengan 11 juta orang (Rachmawati et al., 2022). Gangguan mental emosional jika terus berlanjut, dapat berkembang menjadi masalah psikologis yang lebih serius (Purnamasari et al., 2023).
 
 Remaja menjadi kelompok usia yang rentan terhadap berbagai masalah kesehatan mental (Florensa et al., 2023). Perubahan yang berkaitan dengan perkembangan kejiwaan pada remaja diantaranya meliputi perubahan emosional yang sensitif (Mahmud et al., 2023). Dalam situasi ini, remaja sering menghadapi perilaku seperti kehilangan kontrol emosi, menarik diri dari lingkungan sosial, rasa malu dan bersalah, serta kesulitan berkonsentrasi dalam lingkungan sosial maupun sekolah (Fajaruddin & Sahrul, 2024). Setiap remaja memerlukan kondisi mental yang baik agar dapat berkembang secara sehat, membangun hubungan sosial yang kuat, mampu beradaptasi dengan perubahan, serta bertahan menghadapi tantangan hidup (Sunggung & Jonathan, 2024).
 
 Di tengah tantangan tersebut, perkembangan teknologi memberikan peluang baru untuk mendukung berbagai bidang, termasuk kesehatan mental remaja yang tengah menjadi perhatian utama. Misalnya, sistem pakar berbasis deep learning telah digunakan untuk mendiagnosis gangguan kecemasan menyeluruh secara efektif (Daivan et al., 2024). Teknologi deep learning (DL) mampu mengenali pola kompleks dalam data untuk menghasilkan prediksi yang akurat (Adam et al., 2024). Namun, di tengah peluang tersebut, teknologi juga membawa tantangan, seperti meningkatnya kasus cyberbullying sebagai dampak dari penggunaan media sosial seperti Instagram (IG) yang mengganggu kesehatan mental remaja. Lembaga riset asal Inggris, Ditch The Label, mencatat bahwa IG merupakan platform media sosial dengan tingkat cyberbullying tertinggi (Santoso et al., 2023). Di sisi lain, pengukuran gangguan kejiwaan tetap menjadi tantangan besar karena membutuhkan pendekatan yang akurat dan sistematis. Psikometrika, yang berfokus pada pengukuran atribut psikologis individu, memainkan peran penting dalam mendeteksi gangguan psikologis (Israwan et al., 2024). Penanganan masalah kesehatan mental remaja yang semakin kompleks memerlukan solusi inovatif yang efektif. Deteksi dini gangguan kejiwaan menjadi krusial untuk mencegah dampak serius, terutama pada remaja yang berada dalam fase perkembangan emosional yang labil (Wibowo et al., 2024).
 
 Suatu teknologi DL dibangun dengan berbagai metode diantaranya metode SVM, metode KNN, metode CNN. Dari segi metode tersebut mempunyai kekurangan salah satunya kurangnya adapatasi berbagai bentuk model maupun integrasi berbagai platform. Oleh karena itu, Psycare hadir sebagai solusi cerdas yang mengintegrasikan teknologi dan pendekatan psikologis untuk mendukung deteksi dini serta penanganan gangguan mental remaja secara optimal. Psycare dibangun dengan metode Rule-Based Geometric Analysis (RGBA) yang kami bangun mulai dari perhitungan, dataset, maupun mekanisme sistem tersebut. Hipotesis dari penelitian ini yaitu model dengan metode RGBA dapat mengalisis penyebab, hingga prediksi dari Mental Health (MH) berdasarkan input secara realtime (IG) dan akurasi dari RGBA yaitu mencapai lebih dari 95%.
+</div>
 
 # Isi
 ## Diagram Alur Sistem
+<div align="justify">
 Sistem analisis kesehatan mental berbasis computer vision ini terdiri dari dua komponen utama yang saling terintegrasi, yaitu sistem autentikasi dan sistem analisis kesehatan mental ditunjukan pada Gambar 1. Berikut adalah penjelasan rinci mengenai alur kerja sistem:
+</div>
 1. Sistem Autentikasi (Authentication System) dan Otomatisasi Login IG
+<div align="justify">
 Sistem autentikasi merupakan tahap awal yang berfungsi sebagai gerbang keamanan aplikasi. Dengan menggunakan Selenium Web Driver untuk mengotomatisasi proses login setelah itu sistem melakukan input kredensial ke platform IG dan verifikasi keberhasilan login. Setelah berhasil, sistem berlanjut ke modul analisis kesehatan mental
+</div>
 2. Sistem Analisis Kesehatan Mental (MH Analysis System)
+<div align="justify">
 Sistem akan Inisialisasi Sistem Deteksi Wajah dengan mengaktifkan Media Pipe Face Mesh untuk deteksi dan pelacakan wajah sesuai algoritma RBGA. Selanjutnya melakukan konfigurasi parameter deteksi secara realtime diantaranya jumlah maksimum wajah yang dideteksi; konversi format warna BGR ke RGB; normalisasi citra; peningkatan kualitas citra dan analisis Kondisi Mental menggunakan formulasi 4; ekstraksi fitur wajah Rasio mata (eye aspect ratio) (formulasi 3); Rasio mulut (mouth ratio) (formulasi 4) dan terakhir mengklasifikasikan kondisi mental ke dalam kategori dan Apabila terdeteksi kondisi kritis (kelelahan/stres), sistem menutup IG.
+</div>
 
 ## Sistem yang dibuat
+<div align="justify">
 Berdasarkan flowchart pada Gambar 1, integrasi teknik pengenalan emosi berbasis face recognition menggunakan IG sebagai pemicu emosi, bersama dengan algoritma Rule-Based Geometric Analysis (RBGA) diterapkan dalam program ini dalam mendeteksi kondisi kesehatan mental. Sistem ini menggabungkan deteksi perubahan emosi pada wajah akibat konten visual di IG, yang memicu perubahan tekstur wajah yang khas sesuai konten IG yang dilihat. Dengan memanfaatkan Media Pipe untuk deteksi wajah dan analisis landmark, sistem ini mampu menangkap fitur-fitur visual kompleks dan menciptakan deskripsi detail emosi yang terdeteksi. Untuk tampilan sistem yang dibuat ditunjukan pada Gambar 2
 
 ![image](https://github.com/user-attachments/assets/1f0d6d50-9f5e-4281-9421-fb3d6af5245b)
 
-Gambar 2 (A) Sistem akan melakukan autentikasi dan otomatisasi Aplikasi IG sehingga bisa generate secara realtime konten penyebab perubahan tekstur wajah yang ditunjukan (B) warna merah merupakan generate konten dari sistem secara otomatis sesuai pandangan pengguna (flow eye direction) yang menjadi penyebab perubahan emosi sehingga menampilan (C) tampilan prediksi emosi berdasarkan Rule-Based Geometric Analysis (RBGA) dari prediksi ini bisa diketahui bahwa pengguna mempunyai MH ataupun tidak, Perubahan emosi berdasarkan tekstur wajah yang melihat konten dilakukan secara realtime, apabila perubahan ini secara tiba-tiba maka aplikasi IG akan close dan user akan diberikan saran untuk menghubungi pihak terkait.
+<strong> Gambar 2 (A)</strong> Sistem akan melakukan autentikasi dan otomatisasi Aplikasi IG sehingga bisa generate secara realtime konten penyebab perubahan tekstur wajah yang ditunjukan (B) warna merah merupakan generate konten dari sistem secara otomatis sesuai pandangan pengguna (flow eye direction) yang menjadi penyebab perubahan emosi sehingga menampilan (C) tampilan prediksi emosi berdasarkan Rule-Based Geometric Analysis (RBGA) dari prediksi ini bisa diketahui bahwa pengguna mempunyai MH ataupun tidak, Perubahan emosi berdasarkan tekstur wajah yang melihat konten dilakukan secara realtime, apabila perubahan ini secara tiba-tiba maka aplikasi IG akan close dan user akan diberikan saran untuk menghubungi pihak terkait.
+</div>
 
 ## Rule-Based Geometric Analysis for MH Detection
+<div align="justify">
 RBGA adalah interpretasi geometris berbasis aturan yang ditetapkan berdasarkan lokasi fitur wajah (mata, hidung, mulut), yang digunakan dalam algoritma dengan deskripsi bergambar (landmark). Penelitian (Zhao et al., 2023) telah mengimplementasikan metode RGBA didapat hasil, dapat meningkatkan kinerja yang unggul pada dataset berkualitas rendah dalam multiscale fusion network berbasis akurasi deteksi fitur (mata, hidung dan mulut). Sistem yang dibangun untuk mendeteksi MH dengan model Convolutional Neural Network (CNN) sebagai deteksi emosi dengan mengadopsi fungsi-fungsi aktivasi dan lapisan konvolusi pola visual. Serangkaian perhitungan yang digunakan yaitu
 
 
@@ -57,9 +69,11 @@ Deteksi _MH_ dilakukan dengan menganalisis pola emosi. Probalititas tiap emosi d
 |---|---|
 
 Dimana $z_i$ merupakan output logit untuk hasil bias jumlah data yang diolah (realtime); $P(y_i )$ merupakan probalititas prediksi realtime (output sebernarnya).
+</div>
 
 ## Dataset
-Tabel 1 Analisis dan Penetapan Dataset Emosi untuk memprediksi MH
+<div align="justify">
+<strong>Tabel 1</strong> Analisis dan Penetapan Dataset Emosi untuk memprediksi MH
 
 | Deskripsi Emosional | Batas Parameter | Metode Pengolahan |
 |---|---|---|
@@ -70,8 +84,11 @@ Tabel 1 Analisis dan Penetapan Dataset Emosi untuk memprediksi MH
 | Stressed | BIR > 0.3 | Koordinat alis dan mata ([70, 63, 105, 66, 107], [159, 145, 133]) <br> $BIR =\frac{eye_{height} - brow_{height}}{koordinat [152,1] - koordinat [10,1]}$ |
 
 Pada sistem yang dibangun, dataset dilakukan secara realtime dan disimpan dalam bentuk file csv untuk diolah dan diambil sebuah keputusan akhir berupa saran dan evaluasi setiap membuka aplikasi. File csv memrepresentasikan bentuk emosi yang terekam oleh sistem yang telah diolah menggunakan formulasi 1 – 3 berdasarkan generate konten dari IG. Total emosi yang terdeteksi selama aplikasi ini yaitu 1250 per menit yang bergantung tingkat emosional pengguna dari 1250 dataset yang dikumpulkan maka diolah dengan perbandingan 70% data latih dan 30% data uji. Untuk standarisasi tingkat prediksi MH berdasarkan emosi dapat ditunjukan oleh Tabel 1
+</div>
 
 ## Facial Landmark Localization
+<div align="justify">
+
 Lokalisasi landmark wajah (Coordinat Landmark) yang penting, seperti sudut mata, hidung dan mulut, di dalam wajah yang terdeteksi adalah tujuan dalam menentukan perubahan lengkungan titik yang signifikan sehingga dapat dijadikan model CNN dalam prediksi tertentu. Tahap ini memberikan informasi spasial yang tepat tentang fitur wajah utama, yang penting untuk memungkinkan tugas analisis wajah tingkat lanjut termasuk penyelarasan wajah, analisis ekspresi, dan estimasi tatapan. CNN lainnya yang telah dilatih terutama untuk pelokalan landmark yang digunakan oleh multi-task cascaded convolutional networks (MTCNN). Coordinat Landmark dapat dibangun dengan menggunakan pemprogaman python diantaranya module CV2, Keras, Mediapipe. Pada sistem yang dibangun kami menggunakan CV2 sebagai camera realtime dalam mendeteksi wajah dan mediapipe sebagai landmark wajah. Dengan sistem yang dibangun menggunakan kode progam berikut
 
 | Struktur Algoritma Kode Python menggunakan CV2 dan MediaPipe |
@@ -95,7 +112,7 @@ results = self.face_mesh.process(rgb_frame)
 bytes_per_line = ch * w
 ```
 Pada struktur yang ditunjukan, kode progam tinggal memanggil function flip (mengubah gambar sejalan atau tidak berkebalikan); draw_landmark (mendeteksi background dan membuat titik sesuai bentuk wajah); dan menghitung jumlah perubahan titik (bytes_per_line).
-Tabel 2 Korelasi dan Persentase Prediksi berdasarkan formulasi parameter yang ditetapkan
+<strong>Tabel 2</strong> Korelasi dan Persentase Prediksi berdasarkan formulasi parameter yang ditetapkan
 
 | Formulasi | MH | Rentang | Kepercayaan (%) |
 |---|---|---|---|
@@ -108,8 +125,10 @@ Tabel 2 Korelasi dan Persentase Prediksi berdasarkan formulasi parameter yang di
 | $BR = \frac{(eye_{height} - brow_{height})}{face_{height}}$ | Depression | > 0.30 | 89.4 |
 |  | Anxious | 0.2 - 0.3 | 86.7 |
 |  | Neutral | > 0.25% | 91.2 |
+</div>
 
 ## Mekanisme Korelasi Facial Recognition terhadap MH
+<div align="justify">
 Penelitian ini menggunakan pendekatan computer vision untuk menganalisis MH (depression) melalui ekspresi wajah. Berdasarkan penelitian (Monferrer et al., 2023) di Nature Scientific Reports, terdapat korelasi signifikan antara perubahan mikro-ekspresi wajah dengan kondisi MH, dengan tingkat akurasi mencapai 89.7% untuk deteksi depression. Dengan menggunakan model dari serangkaian formulasi lihat Tabel 2
 Mengacu pada penelitian (Hossain et al., 2024; Liu et al., 2021), sebuah sistem prediksi MH berdasarkan sumber perubahan paramter luar dalam kasus ini yaitu IG, maka validasi parameter tersebut memerlukan pengamatan bentuk perubahan struktur koordinat wajah 30 detik, stabilitas paramter ±0.05, bobot parameter diantaranya (EAR: 40%, MR: 35%; BR: 25%).
 Analisis Hasil Implementasi
@@ -119,7 +138,7 @@ Hasil penelitian menunjukan bahwa metode RBGA menunjukan hasil yang signifikan d
 
 ![image](https://github.com/user-attachments/assets/3b0e701b-2f6e-4d2d-ab7f-053878f70dfc)
 
-Gambar 3 (A) Hasil Analisis facial recognition untuk kondisi MH Neutral (B) kondisi Fatique dan (C) kondisi Positif Mood
+<strong>Gambar 3 (A)</strong> Hasil Analisis facial recognition untuk kondisi MH Neutral (B) kondisi Fatique dan (C) kondisi Positif Mood
 Perbandingan dengan Metode lain
 Tabel 3 Perbandingan Berbagai metode pengolahan Deteksi MH
 
@@ -132,6 +151,7 @@ Tabel 3 Perbandingan Berbagai metode pengolahan Deteksi MH
 | Recall | 88.2 | 80.8 | 96 | 99.75 |
 
 Grafik perbandingan pada Gambar 4 menunjukkan bahwa metode RBGA memberikan peningkatan signifikan dalam hal nilai Accuracy; F1-score; Precision; Recall; ROC. Nilai tersebut diantaranya ditunjukan pada Tabel 3. Hal ini menunjukkan bahwa metode RBGA yang dibangun dapat beradaptasi dan diimplementasikan ke Aplikasi IG. Adapun hasil output dari sistem yang dihasilkan
+</div>
 > Total Predictions: 13240 <br>
 > Correct Predictions: 13184 <br>
 > Accuracy: 99.58% <br>
@@ -141,13 +161,17 @@ Grafik perbandingan pada Gambar 4 menunjukkan bahwa metode RBGA memberikan penin
 ![jkbk](https://github.com/user-attachments/assets/6b1ace2b-dd25-4514-901d-92669b25aff3)
 ![njbnjk](https://github.com/user-attachments/assets/6db76149-f1c5-4da6-bfc5-725b1c85e677)
 
-Gambar 4 (A) Hasil Prediksi Monitoring MH dari 3 kondisi yang terdeteksi selama berselancar di IG 3 hari (B) Hasil perbandingan prediksi saat perubahan kedepannya dan hasil pengolahan prediksi sebelumnya.
+<div align="justify">
+<strong>Gambar 4</strong> (A) Hasil Prediksi Monitoring MH dari 3 kondisi yang terdeteksi selama berselancar di IG 3 hari (B) Hasil perbandingan prediksi saat perubahan kedepannya dan hasil pengolahan prediksi sebelumnya.
 Dari hasil output tersebut menyatakan bahwa tingkat akurasi data sebesar 99.58% dan data ini terus dilatih selama pengguna berinteraksi dengan aplikasi IG. 
 
 Dari hasil tersebut mengungkapkan bahwa bentuk wajah dapat mengindentifikasi tanda-tanda penyebab MH dan penyebab timbulnya gejala yang terjadi (IG). Hal ini dapat dicegah dengan mengurangi pengunaan aplikasi dan sering bersosialisasi dan konsultasi berdasarkan saran sistem selama menggunakan aplikasi.
+</div>
 
 # Penutup
+<div align="justify">
 PsyCare merupakan inovasi berbasis DL yang dirancang untuk membantu mendiagnosis gangguan psikologis pada remaja secara akurat dan efisien. Dengan mengintegrasikan DL, algoritma RBGA, dan analisis emosi menggunakan fitur IG, PsyCare mampu mendeteksi kondisi mental remaja melalui perubahan tekstur wajah secara real-time. Sistem ini tidak hanya memanfaatkan data emosi untuk memberikan prediksi kesehatan mental, tetapi juga menawarkan tindakan preventif, seperti menutup aplikasi jika terdeteksi stres berat dan memberikan saran untuk menghubungi profesional. Inovasi ini diharapkan menjadi solusi efektif dalam mendukung kesehatan mental remaja yang semakin kompleks, memberikan deteksi dini yang akurat, serta mendorong pengembangan teknologi berbasis psikometrika untuk menjawab tantangan kesehatan mental global.
+</div>
 
 # Daftar Pustaka
 
